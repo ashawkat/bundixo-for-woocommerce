@@ -3,7 +3,7 @@
  * Plugin Name: Bundixo for WooCommerce
  * Plugin URI: https://github.com/ashawkat/bundixo-for-woocommerce
  * Description: Build product bundle promotions with tiered quantity discounts — Gutenberg block, shortcode, automatic frequently-bought-together placement on product pages, Vue-powered admin, analytics, and a customer-facing bundle builder widget.
- * Version: 1.1.1
+ * Version: 1.1.2
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: Betatech
@@ -23,7 +23,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'BUNDIXO_VERSION', '1.1.1' );
+define( 'BUNDIXO_VERSION', '1.1.2' );
 define( 'BUNDIXO_DB_VERSION', '1.3' );
 define( 'BUNDIXO_PLUGIN_FILE', __FILE__ );
 define( 'BUNDIXO_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
